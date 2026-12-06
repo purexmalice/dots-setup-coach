@@ -164,7 +164,7 @@ ChatGPT's formal Skills feature (Plugins > Skills, where you can upload a skill)
 - December 2, 2026: OpenAI brought dots to ChatGPT Plus worldwide and expanded to the EEA, the UK and Switzerland. Dots are on Plus, Pro, Business Standard and Business Premium, and on by default for ChatGPT Enterprise.
 - Plus: included in the plan, rolling out gradually to people 18 and older in supported regions, with a daily work limit that's temporarily raised.
 - Set up at chatgpt.com/dots in a desktop browser, in the ChatGPT desktop app (Mac or Windows), or in the iOS or Android app (Dot tab or Dots in the sidebar). Not on mobile web.
-- Texting a dot is a limited Pro beta (US, Canada, Mexico). It isn't on Plus.
+- Texting a dot is a limited Pro beta. It isn't on Plus.
 - A dot can't call you. You can call it from its conversation in the mobile app.
 - Sources:
   - https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
